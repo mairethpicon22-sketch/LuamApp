@@ -1,0 +1,156 @@
+/* 🔤 TIPOGRAFÍA GENERAL */
+body {
+  background: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  color: #000;
+}
+
+/* 🔷 MENÚ */
+nav {
+  background: #cdb4db; /* lila */
+}
+
+/* 🔠 TÍTULOS */
+h4, h5 {
+  font-weight: 800;
+  color: #000;
+}
+
+/* 🟨 TARJETAS DE RESUMEN */
+.saldo {
+  padding: 20px;
+  border-radius: 15px;
+  color: #000;
+  font-weight: 600;
+}
+
+/* 💚 INGRESOS */
+.ingresos {
+  background: #caffbf; /* verde pastel */
+}
+
+/* 💜 GASTOS */
+.gastos {
+  background: #e7c6ff; /* lila claro */
+}
+
+/* 💛 BALANCE */
+.balance {
+  background: #fff3b0; /* amarillo pastel */
+}
+
+/* 🔘 BOTONES */
+.btn.teal {
+  background: #cdb4db !important; /* lila */
+  color: #000;
+  font-weight: 600;
+}
+
+.btn.red {
+  background: #ffadad !important; /* rojo pastel */
+  color: #000;
+}
+
+.btn.green {
+  background: #caffbf !important;
+  color: #000;
+}
+
+/* 📦 TARJETAS GENERALES */
+.card {
+  border-radius: 15px;
+}
+
+/* 🖼️ IMÁGENES (MISMO TAMAÑO) */
+.card-image img {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* 🏷️ TEXTO SOBRE IMAGEN */
+.card-title {
+  font-weight: 800 !important;
+  color: black !important;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 5px;
+  border-radius: 5px;
+}
+
+/* 📋 LISTA */
+.collection-item {
+  color: #000;
+  font-weight: 500;
+}
+
+/* 📌 CENTRAR TITULOS */
+h4 {
+  text-align: center;
+}
+
+
+
+.card-imagen img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  object-position: center;
+  image-rendering: high-quality; /* Mejora la calidad en pantallas HiDPI */
+}
+
+.card {
+  border-radius: 15px;
+}
+
+/* 🔘 BOTÓN INGRESO */
+.ingreso-btn {
+  background: #caffbf; /* verde pastel */
+  color: #000;
+  font-weight: 600;
+  border-radius: 10px;
+}
+
+/* 🔘 BOTÓN GASTO */
+.gasto-btn {
+  background: #e7c6ff; /* lila */
+  color: #000;
+  font-weight: 600;
+  border-radius: 10px;
+}
+
+/* 🔷 NAVBAR PERSONALIZADO */
+.navbar-personalizado {
+  background: #e7c6ff; /* lila suave */
+}
+
+/* TEXTO DEL NAV */
+nav a {
+  color: #000 !important;
+  font-weight: 600;
+}
+/* 🔷 NAVBAR - ARREGLAR ALTURA Y POSICIÓN */
+nav {
+  height: 64px !important;
+  line-height: 64px !important;
+}
+
+/* 🔤 LOGO (FinanzasApp) */
+.brand-logo {
+  line-height: 64px !important;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+nav {
+  height: 70px !important;
+  line-height: 70px !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-logo {
+  position: static !important;
+  transform: none !important;
+  font-weight: 800;
+  font-size: 22px;
+}

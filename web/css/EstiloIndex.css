@@ -1,0 +1,78 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 7/12/2026, 5:14:05 p. m.
+    Author     : LenovoV14G4-AMN
+*/
+/* Diseño del index.jsp*/
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f5eefa;          
+  color: #000;                  
+  margin: 0;
+}
+
+.contenedor {
+  width: 340px;                 
+  margin: 80px auto;            
+  padding: 30px;                
+  background: #ffffff;
+  border-radius: 15px;          
+  border-top: 8px solid #cdb4db;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);  
+}
+
+.contenedor h2 {
+  text-align: center;
+  font-weight: 800;
+  font-size: 28px;              
+  margin: 0;
+}
+
+.subtitulo {
+  text-align: center;
+  color: #555;
+  margin: 5px 0 25px 0;
+}
+
+.campo {
+  margin-bottom: 18px;          
+}
+
+.campo label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.campo input {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #e7c6ff;
+  border-radius: 10px;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+#btnIngresar {
+  width: 100%;
+  padding: 12px;
+  background: #cdb4db;
+  color: #000;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#btnIngresar:hover {
+  background: #e7c6ff;          
+}
+
+.error {
+    color: #d93025;
+    font-size: 0.9rem;
+    margin: 8px 0;
+}

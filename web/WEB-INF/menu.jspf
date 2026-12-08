@@ -1,0 +1,29 @@
+<%--
+    Menu de navegacion compartido por todas las paginas internas.
+    Cada pagina lo agrega con la directiva include (una sola linea).
+    La pagina que lo incluye debe tener las variables "ctx" y "user"
+    e importar recursos.Html.
+    Las tildes van como &aacute; &iacute; &oacute; para que se vean bien en cualquier codificacion.
+--%>
+<nav class="navbar-personalizado">
+    <div class="nav-wrapper">
+        <a href="<%= ctx %>/MenuServlet" class="brand-logo">LuamApp</a>
+        <ul class="right">
+            <li><a href="<%= ctx %>/MenuServlet">Inicio</a></li>
+            <li><a href="<%= ctx %>/CategoriaServlet">Categor&iacute;as</a></li>
+            <li><a href="<%= ctx %>/TransaccionServlet">Transacciones</a></li>
+            <li><a href="<%= ctx %>/GraficoServlet">Gr&aacute;ficos</a></li>
+            <li style="padding: 0 15px; color: #000;">Hola, <b><%= Html.esc(user.getNomUsuario()) %></b></li>
+            <li>
+                <%-- Cerrar sesion va por POST: un enlace (GET) lo podria disparar cualquier pagina externa --%>
+                <form action="<%= ctx %>/UsuarioServlet" method="post" style="display: inline; margin: 0 10px 0 0;">
+                    <input type="hidden" name="accion" value="salir">
+                    <button type="submit" class="btn-small red lighten-1" style="vertical-align: middle;">
+                        Cerrar sesi&oacute;n
+                    </button>
+                </form>
+            </li>
+        </ul>
+    </div>
+</nav>
+                    
